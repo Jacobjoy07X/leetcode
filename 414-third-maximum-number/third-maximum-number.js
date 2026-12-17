@@ -1,0 +1,9 @@
+/**
+ * @param {number[]} nums
+ * @return {number}
+ */
+var thirdMax = function(nums) {
+    const unique = [...new Set(nums)];
+    unique.sort((a, b) => b - a);
+    return unique.length >= 3 ? unique[2] : unique[0];
+};
